@@ -1,10 +1,34 @@
 - layout: left
-  name: University West
-  dates: 09/2020 - 09/2023
-  qualification: MSc Robotics and Automation
-  quote: >
-    Established in 1990, University West is a modern university in Sweden and is widely regarded in terms of its intensive research at the Production Technology Center together with companies such as ABB, Volvo and GKN Aerospace. 
-  description: | # this will include new lines to allow paragraphs
-    During my time at University West I learnt most of my key skills such as <mark>software development</mark> fundamentals of <mark>image processing</mark>, as well as working to tight deadlines. I thouroughly enjoyed my time as university and learnt a lot about a healthy work life balance.
+  name: Doctoral studies
+  qualification: Electrical Engineering
+  dates: In progress
+  description: |
+    Coursework nearly complete. Looking for a new project that allows me to publish work to finish this degree.
 
-    I spent a lot of my free time supporting lecturers throughout their courses online and taking on roles such as *Teaching Assistant* and *Seminar Leader* where I led discussions on courses and student talks.
+- layout: left
+  name: University West, Sweden
+  qualification: MSc Robotics and Automation
+  dates: 09/2020 - 09/2023
+  description: |
+    Software development and image processing for robotics. Also worked as a teaching assistant and seminar leader.
+
+- layout: left
+  name: HS Mittweida, Germany
+  qualification: Dipl.-Ing. (FH) Mechanical Engineering / Mechatronics
+  dates: 2017 - 2019
+  description: |
+    Diploma project in production engineering at AIRSKIN / Blue Danube Robotics.
+
+- layout: left
+  name: JKU Linz
+  qualification: BSc Artificial Intelligence
+  dates: 2023 - present
+  description: |
+    Distance learning, because none of my earlier degrees covered AI.
+
+- layout: left
+  name: UAS Burgenland
+  qualification: MA European Studies - Management of EU Projects
+  dates: 2026 - present
+  description: |
+    Part-Time studies to acquire skills on funding and managing EU projects.
