@@ -3,3 +3,52 @@
 ---
 
 @import 'modern-resume-theme';
+
+$ink: #22272e;
+$muted: #5a6470;
+$accent: #0b6e75;
+$line: #dfe4e8;
+
+body { color: $ink; }
+.wrapper > .container, .header-container, .footer-container { max-width: 960px; }
+
+// Header
+.header-container { margin-top: 40px; }
+.header-left { margin-top: 0; }
+h1 { font-weight: 700; letter-spacing: -0.02em; }
+h2 { font-size: 1.9rem; font-weight: 400; color: $muted; }
+
+// Section headings: left-aligned and quieter
+h3 {
+  text-align: left;
+  font-size: 2.2rem;
+  font-weight: 700;
+  border-bottom: 1px solid $line;
+  margin-bottom: 24px;
+}
+.wrapper > .container { margin-top: 48px; }
+
+// Readable text: no justified gaps, shorter lines
+p, ul { text-align: left; line-height: 1.6; }
+.intro-container p, .layout p, .more-container p { max-width: 65ch; }
+.intro-container p, .more-container p { margin-bottom: 1.4rem; }
+
+a { color: $accent; text-decoration: underline; text-underline-offset: 2px; }
+a:hover, a:focus { color: $ink; }
+a:focus-visible { outline: 2px solid $accent; outline-offset: 3px; }
+
+// Entries
+.layout { margin-top: 2.4rem; }
+.layout .details { justify-content: flex-start; }
+.layout .details h4 { font-size: 1.8rem; font-weight: 700; }
+.layout .details p { font-size: 1.5rem; font-weight: 400; color: $muted; }
+.layout .details p b { color: $ink; }
+.layout .details .link { font-size: 1.4rem; font-style: normal; color: $accent; overflow-wrap: anywhere; }
+@media screen and (max-width: 767px) {
+  .layout .details, .layout .details p { text-align: left !important; }
+  .layout .details { margin-bottom: 0.8rem; }
+}
+
+.profile-img { width: 180px; height: 180px; border-radius: 12px; box-shadow: none; }
+.footer-container { margin-top: 64px; margin-bottom: 32px; }
+.footer-container p, .footer-container a { font-style: normal; text-align: left; }
