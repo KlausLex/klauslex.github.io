@@ -17,18 +17,18 @@
   job_title: Robots in supply shafts
   dates: Rosenbauer, with AIT
   description: |
-    Robotic inspection of supply shafts. I worked on environment perception for mobile robots with 3D vision, RGB, time-of-flight and stereo cameras in ROS 2, C++ and Python. [Project page](https://projekte.ffg.at/projekt/3c72433e-f36b-1410-85ed-00d3c07d99bb/pdf)
+    Robotic inspection of supply shafts. I worked on environment perception for mobile robots with 3D vision, RGB, time-of-flight and stereo cameras in ROS 2, C++ and Python. [Project page](https://projekte.ffg.at/projekt/3c72433e-f36b-1410-85ed-00d3c07d99bb)
 
 - layout: left
   name: SURUx2
   job_title: Keeping people at a safe distance
   dates: Rosenbauer, with AIT
   description: |
-    Remote checks of objects for hazardous substances and explosive devices with a robot, so that people can keep their distance. I worked on perception for the robot. [Project page](https://projekte.ffg.at/projekt/4489870/pdf)
+    Remote checks of objects for hazardous substances and explosive devices with a robot, so that people can keep their distance. I worked on perception for the robot. [Project page](https://projekte.ffg.at/projekt/1846433e-f36b-1410-85ec-00d3c07d99bb)
 
 - layout: left
   name: Publication
   job_title: EUROSENSORS 2025
   dates: AMA Science, pp. 466–467
   description: |
-    Lex, K.; Sauter, T.; Brückl, H. *Limitations of LWIR Cameras for Industrial Air Leak Detection.* 37th European Conference on Solid-State Transducers.
+    Lex, K.; Sauter, T.; Brückl, H. *Limitations of LWIR Cameras for Industrial Air Leak Detection.* 37th European Conference on Solid-State Transducers. [Paper page](https://www.ama-science.org/proceedings/details/6365)
