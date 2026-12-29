@@ -4,7 +4,7 @@ favicon: images/favicon.ico
 
 # Personal info
 name: Klaus Lex
-title: Robotics, AI and the occasional dog
+title: Robotics, AI and dogs
 description: Klaus Lex is a robotics engineer and researcher in Vienna interested in robot perception, robot learning and unconventional robots.
 # email: klaus@klauslex.com
 # website: www.klauslex.com
@@ -42,7 +42,7 @@ about_content: | # this will include new lines to allow paragraphs
   
   What fascinates me most are **humanoid, legged, soft and otherwise unconventional robots**, and how they learn to move. <br> I'm studying artificial intelligence on the side to understand that better. <br>
   
-  **Want to talk about robots?** [Find me on LinkedIn](https://www.linkedin.com/in/{{ site.linkedin_username }}).
+  **Want to talk about robots?** [Find me on LinkedIn](https://www.linkedin.com/in/{{linkedin_username}}).
 
 # Projects Section
 projects_title: Things I've worked on
