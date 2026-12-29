@@ -3,52 +3,37 @@
   link: www.wienenergie.at
   job_title: Research Intern
   dates: 12/2025 - 11/2026
-  quote: >
-    Around two million people, 230,000 commercial and industrial customers, and 4,500 agricultural businesses rely on Wien Energie.<br>As Austria’s largest regional energy provider, we supply homes and businesses in and around Vienna with energy and a wide range of related services.
-  description: | # this will include new lines to allow paragraphs
-    Technically a part of the Robotics Software Development team, practically an intern in isolation in the department Smart Inspection, I have wrapped up the system integration and data collection part of the company on the subject of air leak detection for the "research" project "AI-RoboSens".
-   
-- layout: left
-  company: UAS IMC Krems
-  link: www.imc.ac.at
-  job_title: Physics Lecturer
-  dates: 09/2025 - 03/2026
-  quote: >
-    The IMC University of Applied Sciences Krems (Austrian German: IMC Hochschule für angewandte Wissenschaften Krems) is a private Austrian university.
-  description: | # this will include new lines to allow paragraphs
-    IMC Krems gave me the unique opportunity to realize my dream of giving back some of the knowledge I have come to acquire so far by teaching 1st year bachelor students of the degree program "Medical and Pharmaceutical Biotechnology" in the course Applied Physics - Theory (APT1VO)
+  description: |
+    Integrated multimodal camera sensors on a Boston Dynamics Spot and completed the system integration and data collection for air leak detection in AI-RoboSens.
 
-   
 - layout: left
   company: University for Continuing Education Krems
   link: www.donau-uni.ac.at
   job_title: Scientist
   dates: 11/2023 - 11/2026
-  quote: >
-    The University for Continuing Education Krems (German: Universität für Weiterbildung Krems) is an Austrian university specializing in further education for working professionals.
-  description: | # this will include new lines to allow paragraphs
-    At the department of integrated sensor systems I worked on the FFG-funded industrial "research"-project "AI-RoboSens" to detect air leaks using a Spot robot from Boston Dynamics equipped with an acoustic imager and a thermal camera. <br>
-    Working on a REST API wrapper, and a Boston Dynamics SDK wrapper in python and for ROS, I designed a data collection pipeline fetching RAW data from a Fluke SV600 acoustic imager, as well as the SpotCAM+IR payload.
-   
+  description: |
+    Applied research in multimodal sensor fusion at the Department for Integrated Sensor Systems. Built computer vision pipelines in MATLAB and Python, and published on the limits of thermal cameras for leak detection.
+
+- layout: left
+  company: IMC Krems
+  link: www.imc.ac.at
+  job_title: Physics Lecturer
+  dates: 09/2025 - 03/2026
+  description: |
+    Planned and taught "Applied Physics – Theory" for first-year students of Medical and Pharmaceutical Biotechnology, and examined about 100 students.
 
 - layout: left
   company: Rosenbauer
   link: www.rosenbauer.com
   job_title: Research Intern
   dates: 02/2023 - 07/2023<br>06/2022 - 11/2022
-  quote: >
-    Rosenbauer is the world’s leading manufacturer of systems for firefighting and disaster protection. For more than 150 years, the name has stood for significant innovations and ground-breaking technology in the manufacture of firefighting vehicles and extinguishing systems in accordance with European and US standards..
-  description: | # this will include new lines to allow paragraphs
-    At the department of research & innovation I work on <mark>sensor integration</mark> and <mark>environmental detection</mark> for mission support systems. Using <mark>Linux</mark> as my daily driver, I'm working with <mark>ROS</mark> all day, writing code in mostly <mark>Python</mark> & <mark>C++</mark>. Further, I get hands-on experiences in motor control using <mark>CAN bus</mark> and <mark>network sockets</mark>.
-   
+  description: |
+    Worked on sensor integration and environment perception for mission support systems in ROS, Python and C++, plus motor control over CAN bus and network sockets.
 
 - layout: left
   company: Knorr-Bremse
   link: www.knorr-bremse.at/
   job_title: Working Student
   dates: 04/2021 - 05/2022
-  quote: >
-    Knorr-Bremse has pursued a single mission for over 110 years: to make mobility on roads and railways safe, sustainable and environmentally friendly. Today the Knorr-Bremse Group, based in Munich, is the world’s leading manufacturer of braking systems and a leading supplier of safety-critical sub-systems for rail and commercial vehicles..
-  description: | # this will include new lines to allow paragraphs
-    As a <mark>working student</mark> I was responsible for the <mark>documentation</mark> of testing equipment. <br>
-    There I have mainly created <mark>manuals</mark> and <mark>pneumatic plans</mark>, but also created a few <mark>machine vision</mark> applications for automated testing operations using <mark>industrial cameras</mark>.
+  description: |
+    Documented test equipment with manuals and pneumatic plans, and built machine vision applications with industrial cameras for automated testing.
