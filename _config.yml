@@ -4,9 +4,10 @@ favicon: images/favicon.ico
 
 # Personal info
 name: Klaus Lex
-title: Loving Dogs & Soft / Humanoid / Legged/ or just Unconventional Robots
+title: Robotics, AI and the occasional dog
+description: Klaus Lex is a robotics engineer and researcher in Vienna interested in robot perception, robot learning and unconventional robots.
 # email: klaus@klauslex.com
-website: www.klauslex.com
+# website: www.klauslex.com
 
 # Social links
 twitter_username: klaus_lex
@@ -29,25 +30,19 @@ linkedin_username: klauslex
 #   icon: font awesome brand icon name (eg. fab fa-twitter) (https://fontawesome.com/icons?d=gallery&s=brands&m=free)
 #   url: Link url (eg. https://google.com)
 
-medium_username: klaus_lex
+# medium_username: klaus_lex
 
 # About Section
 # about_title: About Me
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
-  Hi, I'm Klaus - Vienna-based dog-lover & aspiring PhD student in fundamental research.<br>
-
-  I was supposed to do scientific work in the field of <mark>computer vision</mark>, <mark>sensor fusion</mark> & <mark>artificial intelligence</mark>, but lack of funding had me spend most of my time doing engineering for some API work while locked down in system integration hell, barely working on some image processing tasks.
-  During my studies in mechanical engineering & robotics I realized that applied research/work is not my cup of tea - and I'm much more interested in <mark>fundamental or basic reasearch</mark>.
-
-  My research interests thus moved on to the general area of <mark>biomimetics</mark>. <br>
-  More specifically, I'm interested in <mark>humanoid robotics</mark> and <mark>legged locomotion</mark>, or really any unconventional robots that are as far away from practical, industry-related work as possible.. <br>
-  Tbh, I'm not that picky. I just prefer not to wither away in the industry doing some mundane engineers work and code-monkeying while paid pennies, as well as having to take <mark>PTO</mark> to watch people post about <mark>ICRA</mark>, <mark>ARSO</mark> and other robotics related conferences online - especially when they're in my hometown, and knowing, that my colleagues get paid to personally attend. <br> <br>
-  If you're looking for a <mark>PhD student</mark> who's had a lot of experience in different fields and would love to go present work at<mark>ICRA</mark>, <mark>NeurIPS</mark>, <mark>ICLR</mark>, <mark>ICML</mark>, etc. and publish in journals, please reach out! <3
-  
+  Hi, I'm Klaus, a robotics engineer, researcher and dog lover based in Vienna.
+  I came to robotics through mechanical engineering, and most of my work so far has been about helping robots make sense of their surroundings with cameras and other sensors. I've worked with a Boston Dynamics Spot, taught physics and helped bring scientists into pubs.
+  What fascinates me most are **humanoid, legged, soft and otherwise unconventional robots**, and how they learn to move. I'm studying artificial intelligence on the side to understand that better.
+  **Want to talk robots?** [Find me on LinkedIn](https://www.linkedin.com/in/klauslex).
 
 # Projects Section
-# projects_title: Projects
+projects_title: Things I've worked on
 
 # Experience Section
 # experience_title: Experience
@@ -56,24 +51,11 @@ about_content: | # this will include new lines to allow paragraphs
 # educaton_title: Education
 
 # More Section
-# more_title: A Little More About Me
-more_content: | # this will include new lines to allow paragraphs
-  
-  When I'm not working, I continue my pursuit for science. <br>
-  I serve as VP for the great science festival [Pint of Science Austria](https://pintofscience.at/), where I lead a team of 4 people in organizing tech-related talks by scientists to present their work at local pubs. <br>
-  Additionally I coordinate and manage robotics related Mars analogue research projects at the [Austrian Space Forum](https://oewf.org/).
-
-  The little time I have left spend on a mixture of:
-   - What "little" time is left, you dummy?
-   - Commuting
-   - Studying
-   - <s>Photography</s>  
-   - <s>3D printing</s>  
-   - <s>3D-Modelling in my favorite modeller <mark>BLENDER</mark> or hating on <mark>FreeCAD</mark></s>  
-   - <s>Image editing in <mark>Affinity Suite</mark> and <mark>Adobe Lightroom</mark> as well as</s>  
-   - <s>Video editing in <mark>Vegas</mark> and <mark>Final Cut</mark></s>  
-
-
+more_title: Outside worke
+more_content: |
+  **Pint of Science Austria.** As vice president I lead a team of four that brings scientists into local pubs to talk about their work. [pintofscience.at](https://pintofscience.at/)
+  **Austrian Space Forum.** I coordinate robotics-related research projects for Mars analogue missions. [oewf.org](https://oewf.org/)
+  I also love dogs, and when time allows I enjoy photography, 3D printing and modelling in Blender.
 
 # Footer
 footer_show_references: true
