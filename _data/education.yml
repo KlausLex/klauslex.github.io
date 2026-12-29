@@ -20,6 +20,13 @@
     Diploma project in production engineering at AIRSKIN / Blue Danube Robotics.
 
 - layout: left
+  name: HTL TGM
+  qualification: A-levels - Mechanical Engineering
+  dates: 2004 - 2009
+  description: |
+    Mechanical Engineering – Specialization in General Mechanical and Plant Engineering.
+
+- layout: left
   name: JKU Linz
   qualification: BSc Artificial Intelligence
   dates: 2023 - present
