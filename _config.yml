@@ -36,11 +36,11 @@ linkedin_username: klauslex
 # about_title: About Me
 about_profile_image: images/profile.jpg
 about_content: | # this will include new lines to allow paragraphs
-  Hi, I'm Klaus, a robotics engineer, researcher and dog lover based in Vienna.
+  Hi, I'm Klaus, a robotics engineer, researcher and dog lover based in Vienna. <br>
   
-  I came to robotics through mechanical engineering, and most of my work so far has been about helping robots make sense of their surroundings with cameras and other sensors. I've worked with a Boston Dynamics Spot, taught physics and helped bring scientists into pubs.
+  I came to robotics through mechanical engineering, and most of my work so far has been about helping robots make sense of their surroundings with cameras and other sensors. I've worked with a Boston Dynamics Spot, taught physics and helped bring scientists into pubs. <br>
   
-  What fascinates me most are **humanoid, legged, soft and otherwise unconventional robots**, and how they learn to move. I'm studying artificial intelligence on the side to understand that better.
+  What fascinates me most are **humanoid, legged, soft and otherwise unconventional robots**, and how they learn to move. I'm studying artificial intelligence on the side to understand that better. <br>
   
   **Want to talk robots?** [Find me on LinkedIn](https://www.linkedin.com/in/klauslex).
 
@@ -56,9 +56,9 @@ projects_title: Things I've worked on
 # More Section
 more_title: Outside worke
 more_content: |
-  **Pint of Science Austria.** As vice president I lead a team of four that brings scientists into local pubs to talk about their work. [pintofscience.at](https://pintofscience.at/)
+  **Pint of Science Austria.** As vice president I lead a team of four that brings scientists into local pubs to talk about their work. [pintofscience.at](https://pintofscience.at/) <br>
   
-  **Austrian Space Forum.** I coordinate robotics-related research projects for Mars analogue missions. [oewf.org](https://oewf.org/)
+  **Austrian Space Forum.** I coordinate robotics-related research projects for Mars analogue missions. [oewf.org](https://oewf.org/) <br>
   
   I also love dogs, and when time allows I enjoy photography, 3D printing and modelling in Blender.
 
